@@ -1,0 +1,19 @@
+{
+  "wheel_id": 156,
+  "structure": "umbrella",
+  "slug": "bathrenovationmelbourne-102",
+  "project": "bathroom-renovations-melbourne-costs-2506e276e8165091a5dc47242b",
+  "parent_t1_ref": "bathrenovationmelbourne-150",
+  "node_role": "feeder",
+  "money_target": "bathrenovationmelbourne.com.au",
+  "primary_kw": "bathroom renovations melbourne costs",
+  "intended_url": "https://aumedia.neocities.org/bathroom-renovations-melbourne-costs-2506e276e8165091a5dc47242b/",
+  "writeback_nonce": "41b391b81be94c0c",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/bathrenovationmelbourne-150/",
+      "anchor": "bathroom renovations melbourne",
+      "rel": "follow"
+    }
+  ]
+}
